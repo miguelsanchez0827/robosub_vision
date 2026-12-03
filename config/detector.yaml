@@ -1,0 +1,2 @@
+model_path: yolo26n.pt
+confidence: 0.5

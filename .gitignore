@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyCharm settings
+.idea/
+
+# YOLO model weights
+*.pt
+
+# Training results
+runs/
+
+# Dataset files
+data/
